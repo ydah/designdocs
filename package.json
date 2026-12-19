@@ -30,7 +30,7 @@
     "unist-util-visit": "^5.1.0"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
+    "@astrojs/check": "^0.9.12",
     "lefthook": "^2.1.10",
     "pagefind": "^1.5.2"
   }
